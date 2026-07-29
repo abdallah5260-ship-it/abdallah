@@ -1,0 +1,360 @@
+:root {
+    --primary-color: #0b57d0;
+    --dark-blue: #002d62;
+    --bg-color: #f8fafc;
+    --sidebar-bg: #2258a5;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --white: #ffffff;
+    --success: #10b981;
+    --danger: #ef4444;
+    --warning: #f59e0b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+  
+    color: #926f6f;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* الحاوية الجديدة لجمع السايدبار والمحتوى */
+.app-container {
+    display: flex;
+    min-height: calc(100vh - 70px); /* يطرح طول الهيدر */
+    background-image: url(./file_00000000490c81f499de05073672cc87.png);
+}
+
+.container {
+    width: 85%;
+    margin: 33px auto;
+    max-width: 1200px;
+}
+
+/* شريط التنقل العلوي */
+.nav {
+    background-color: #0b439c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    height: 70px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;                          
+}
+
+.logo-text .main-title {
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.nav-btn {
+    background-color: rgba(255,255,255,0.15);
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: rgba(255,255,255,0.3);
+}
+
+.contact-btn {
+    background-color: #1d72dd;
+}
+
+.contact-btn:hover {
+    background-color: #155cb4;
+}
+
+/* قسم الهيرو */
+.hero-section {
+    background-image: url(./file_00000000490c81f499de05073672cc87.png);
+    background-position-y: center;
+    padding: 183px 1px ;
+    display: flex;
+}
+
+.hero-container {
+    width: 85%;
+    margin: 0 auto;
+    display: flex;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    color: #0e2a47;
+    line-height: 1.3;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-content .highlight {
+    color: #1d72dd;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.quick {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.q-icon {
+    background: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    gap: 8px;
+    min-width: 90px;
+    border: 1px solid #eef2f7;
+    align-items: center;
+}
+
+.q-icon i {
+    color: #1d72dd;
+    font-size: 1.2rem;
+}
+
+.q-icon span {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #444;
+}
+
+/* الكروت */
+.cards-section {
+    padding: 99px 400px;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.card-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.card-icon {
+    font-size: 2.2rem;
+    color: #1d72dd;
+    background: #eaf2fc;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #0e2a47;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex-grow: 1; /* لجعل الأزرار متناسقة في الأسفل */
+}
+
+.card-btn {
+    width: 100%;
+    max-width: 180px;
+    background: #0b439c;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 23px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    margin: 5px 0;
+    text-align: center;
+}
+
+.card-btn:hover {
+    background: #1d72dd;
+}
+
+/* الفوتر */
+.main-footer {
+    background: #062861;
+    color: white;
+    padding: 60px 0 20px 0;
+    margin-top: auto;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-col h4 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-col h4::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 40px;
+    height: 2px;
+    background: #1d72dd;
+}
+
+.footer-col p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul a:hover {
+    color: #1d72dd;
+    padding-right: 5px;
+    transition: 0.2s;
+}
+
+/* القائمة الجانبية المحسنة والمثبتة بنجاح 📌 */
+.sidebar {
+    width: 260px;
+    background-color: var(--sidebar-bg);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 70px; /* يبدأ مباشرة تحت الهيدر العلوي */
+    height: calc(100vh - 70px); /* يملأ الطول المتبقي من الشاشة */
+    z-index: 100;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.05);
+}
+
+.sidebar-brand {
+    padding: 24px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-brand h2 {
+    font-size: 22px;
+    color: var(--white);
+}
+
+.sidebar-brand p {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 4px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 20px 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-menu li a {
+    display: flex;
+    align-items: center;
+    padding: 14px 24px;
+    color: #cbd5e1;
+    font-size: 15px;
+    transition: all 0.2s ease;
+    gap: 12px;
+}
+
+.sidebar-menu li a:hover, .sidebar-menu li.active a {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    border-right: 4px solid var(--primary-color);
+}
+
+/* المحتوى الرئيسي */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-color);
+}

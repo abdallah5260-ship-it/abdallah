@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    padding: 30px;
+}
+
+ .page-header {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+}
+
+ .page-header h1 {
+    font-size: 22px;
+    color: #002d62;
+}
+
+.data-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.card-header {
+    padding: 20px 24px;
+    border-bottom: 1px solid #e2e8f0;
+   
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #002d62;
+}
+
+.form-section-title {
+    grid-column: 1 / -1;
+    font-size: 14px;
+    font-weight: bold;
+    color: #0b57d0;
+  
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));       /* توزيع العناصر على الصفحة عرض*/
+    gap: 20px;
+    padding: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;                                  /* المسافة بين الاسطر*/
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #334155;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    padding: 11px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+ 
+    background-color: #f8fafc;
+   
+}
+
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: #0b57d0;
+    background-color: #fff;
+}
+
+.form-actions {
+    padding: 10px;
+ 
+
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: #0b57d0;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #0045b5;
+}

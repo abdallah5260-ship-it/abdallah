@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعديل بيانات الطلاب</title>
+    <link rel="stylesheet" href="style.">
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+    <div class="page-header">
+        <div class="page-title">
+            <h1>تعديل بيانات طالب</h1>
+            <p>الطلاب / إدارة الطلاب / استمارة التسجيل</p>
+        </div>
+    </div>
+
+    <div class="data-card">
+        <div class="card-header">
+            <div class="card-title">قم بتعبئة بيانات الطالب </div>
+        </div>
+        
+        <form >
+            <div class="form-grid">
+                
+                <div class="form-section-title">البيانات الشخصية</div>
+
+                <div class="form-group">
+                    <label>الاسم الكامل (رباعي)</label>
+                    <input type="text" placeholder="أدخل اسم الطالب رباعياً" required>
+                </div>
+
+                <div class="form-group">
+                    <label>الهوية الشخصية / جواز السفر</label>
+                    <input type="text" placeholder="أدخل رقم الهوية أو الجواز" required>
+                </div>
+
+                <div class="form-group">
+                    <label>تاريخ الميلاد</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>الجنس</label>
+                    <select required>
+                        <option value="">اختر الجنس</option>
+                        <option value="male">ذكر</option>
+                        <option value="female">أنثى</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>رقم الهاتف / الواتساب</label>
+                    <input type="tel" placeholder="05xxxxxxxx" required>
+                </div>
+
+                <div class="form-group">
+                    <label>البريد الإلكتروني الشخصي</label>
+                    <input type="email" placeholder="example@gmail.com">
+                </div>
+
+                <div class="form-section-title">البيانات الأكاديمية والتسجيل</div>
+
+
+                <div class="form-group">
+                    <label>الكلية / القسم الأكاديمي</label>
+                    <select required>
+                        <option value="">اختر القسم</option>
+                        <option value="it">تقنية معلومات</option>
+                        <option value="se">محاسبة</option>
+                        <option value="cs">امن سيبراني</option>
+                        <option value="is">نظم معلومات</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">تعديل البيانات</button>
+               
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

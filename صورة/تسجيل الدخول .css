@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;       /* الكتابة بالنص  */
+    align-items: center;
+    min-height: 100vh;              /* الكتابة في نص النص  */
+   background: #031b42;
+
+}
+
+.container{
+    position: relative;
+    width: 256px;
+    height: 256px;
+    display: flex;
+    justify-content: center;
+    align-items: center;                /*  تنزيل الكتابة قليلا */
+
+
+}
+
+.container span{
+    position: absolute;
+    left: 0;
+    width: 32px;
+    height: 6px;
+    background: #ffffff;
+    border-radius: 8px;
+    transform-origin: 128px;
+    transform: scale(2.2) rotate(calc(var(--i) * (360deg /50)));         /* تقوم بعمل الداره   */
+    animation: blink 3s linear infinite; 
+    animation-delay: calc(var(--i) * (3s / 50));
+}
+
+@keyframes blink{
+    0%{
+        background: #031b42;                                            /* تلوين الدائره وجعلها تدور */
+    }
+
+    25%{
+        background: #4b6583;
+    }
+}
+
+.login-box{
+    position: absolute;
+    width: 400px;                                               /*  تجعل الكتابة في اليسار */
+}
+
+form{
+    width: 100%;
+    padding: 0 50px;
+}
+
+h2,h3{
+    font-size: 2em;
+    color: #ffffff;       
+    text-align: center;
+}
+
+.input-box{
+    margin: 25px 0;
+
+}
+
+input{
+    width: 100%;
+    height: 50px;
+    background: transparent;                                     /* تجعل لون حقل الادخال مثل لون الصفحة */
+    border: 2px solid #0b439c;;                                  /*تغير لون حواف حقل الادخال */
+    outline: none;
+    border-radius: 40px;                                           /* تجعل حواف حقل الادخال مقوس  */
+    font-size: 1em;
+    color: #ffffff;
+    padding: 0 20px;
+    transition:  .5s ease;
+
+}
+
+input:focus{
+    border-color: rgb(93, 108, 179);
+
+}
+
+label{
+    position: absolute;
+    top: 50%;
+    left: 20px;                                                    /* تجعل الكتابة في نص حقل الادخال */
+    transform: translateY(-50%);
+    font-size: 1em;
+    color: #ffff;                  
+    pointer-events: none;
+    transition:  .5s ease;
+}
+
+input:focus{
+   
+    font-size: .8em;
+
+}
+
+.forgot-pass{
+    margin: -15px 0 10px;
+    text-align: center;
+}
+
+.forgot-pass a{
+    font-size: .85em;
+    color: #ffff;
+    text-decoration: none;
+}
+
+.btn{
+    width: 100%;
+    height: 45px;
+    background: #0b439c;                                          /*  تلوين حقل الارسال  */
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 1em;
+    color: #f0f0f1;
+    font-weight: 600;
+
+}
+
+.signup-link{
+    margin: 20px 0 10px;
+    text-align: center;
+}
+
+.signup-link a{
+    font-family: 1em;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
